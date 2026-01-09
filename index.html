@@ -1,20 +1,86 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Introduction</title>
+    <meta charset="UTF-8">
+    <title>FOUND Tool</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: #0f172a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            color: #ffffff;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: #38bdf8;
+            animation: slideDown 1.5s ease-out;
+        }
+
+        p {
+            font-size: 18px;
+            margin-top: 10px;
+            animation: fadeIn 3s ease-in;
+        }
+
+        .typing {
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 3px solid #38bdf8;
+            width: 0;
+            animation: typing 4s steps(40, end) forwards,
+                       blink 0.8s infinite;
+            margin: auto;
+            font-size: 20px;
+            color: #e5e7eb;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        @keyframes blink {
+            50% { border-color: transparent; }
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello, I am Murari Kumar</h1>
-    <p>I am a student learning programming and technology.</p>
 
-    <h2>Skills</h2>
-    <ul>
-        <li>C Programming</li>
-        <li>HTML & CSS</li>
-        <li>Basic SQL</li>
-    </ul>
+<div class="container">
+    <h1>FOUND Tool</h1>
+    <div class="typing">
+        Fast Open Utility for Network Discovery
+    </div>
+    <p>
+        A Linux & Termux reconnaissance tool inspired by open-source projects.<br>
+        Created for learning and academic purposes.
+    </p>
+</div>
 
-    <h2>Contact</h2>
-    <p>Email: murarikumarstm102.com</p>
 </body>
 </html>
